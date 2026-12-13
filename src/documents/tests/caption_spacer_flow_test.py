@@ -8,6 +8,8 @@ from caption_row_flow_fixture import generate
 from record_caption_spacer_flow import FOLDER, record
 
 
+import utils.transport
+import utils.session
 class CaptionSpacerFlow(unittest.TestCase):
     def test_suppressed_styled_bottom_edge_changes_native_flow(self):
         native = record()
