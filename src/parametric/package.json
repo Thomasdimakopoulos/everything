@@ -9,8 +9,8 @@
     "node": ">=22.12"
   },
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && tsc --noEmit && vite build",
+    "dev": "node initiate && vite",
+    "build": "node initiate && tsc --noEmit && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",

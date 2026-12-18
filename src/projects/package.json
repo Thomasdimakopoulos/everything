@@ -6,8 +6,8 @@
   "private": true,
   "license": "MIT",
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && vite build",
+    "dev": "node initiate && vite",
+    "build": "node initiate && vite build",
     "icons": "bash scripts/build-icons.sh",
     "preview": "vite preview",
     "test": "vitest run",

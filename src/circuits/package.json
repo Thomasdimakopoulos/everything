@@ -8,13 +8,13 @@
     "node": ">=22.12"
   },
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && vite build",
+    "dev": "node initiate && vite",
+    "build": "node initiate && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:rust": "cargo test --manifest-path wasm/kernel/Cargo.toml",
-    "build:wasm": "node init && node tools/build-wasm.mjs",
+    "build:wasm": "node initiate && node tools/build-wasm.mjs",
     "check:licenses": "node tools/check-licenses.mjs",
     "prebuild": "npm run check:licenses"
   },
